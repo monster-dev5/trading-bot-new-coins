@@ -18,3 +18,4 @@ See the video linked below for an explanation and rationale behind the bot.**
 
 [![binance new coin listings bot](https://img.youtube.com/vi/mIa9eQDhubs/0.jpg)](https://www.youtube.com/watch?v=mIa9eQDhubs)
 
+If you have some question with this project, feel free to reach out.
