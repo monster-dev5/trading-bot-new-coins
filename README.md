@@ -15,6 +15,7 @@ It comes with a live and test mode so naturally, use at your own risk.
 
 **The new coins crypto trading bot explained in more detail.<br> 
 See the video linked below for an explanation and rationale behind the bot.**
+If you want, I'll provide our source for free
 
 [![binance new coin listings bot](https://img.youtube.com/vi/mIa9eQDhubs/0.jpg)](https://www.youtube.com/watch?v=mIa9eQDhubs)
 
